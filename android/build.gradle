@@ -27,7 +27,7 @@ apply plugin: 'kotlin-android'
 android {
     namespace "dev.micazi.laravel_flutter_pusher_plus"
     
-    compileSdkVersion 30
+    compileSdkVersion 34
 
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_1_8
@@ -43,8 +43,8 @@ android {
     }
 
     defaultConfig {
-        minSdkVersion 16
-        testInstrumentationRunner 'android.support.test.runner.AndroidJUnitRunner'
+        minSdkVersion 21
+        testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
     }
     lintOptions {
         disable 'InvalidPackage'
